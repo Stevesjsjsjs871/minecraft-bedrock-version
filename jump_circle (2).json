@@ -1,0 +1,5 @@
+// File made by tg: @hopecheats
+// КТО СПИЗДИТ ТОТ СЫН БЛЯДУХИ
+// YT: hopeyodie
+
+{"animation_controllers":{"controller.animation.jump_circle":{"initial_state":"default","states":{"default":{"transitions":[{"ready":"q.is_jumping && !q.is_sleeping && !q.is_swimming"}]},"ready":{"transitions":[{"show":"q.is_on_ground"}]},"show":{"on_entry":["v.life_time = q.life_time;"],"particle_effects":[{"effect":"jump_circle","locator":"root"}],"transitions":[{"default":"(q.life_time-v.life_time)>0.225"}]}}}},"format_version":"1.10.0"}

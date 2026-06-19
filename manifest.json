@@ -1,0 +1,20 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "§l§6Astoria Client§r - Jump Circle & Visuals",
+    "name": "§l§6Astoria Client§r §7v1.0.4",
+    "uuid": "a7b8c9d0-e1f2-3a4b-5c6d-7e8f9a0b1c2d",
+    "version": [1, 0, 4],
+    "min_engine_version": [1, 20, 30]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "b8c9d0e1-f2a3-4b5c-6d7e-8f9a0b1c2d3e",
+      "version": [1, 0, 4]
+    }
+  ],
+  "capabilities": [
+    "experimental_custom_ui"
+  ]
+}
